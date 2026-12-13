@@ -13,7 +13,6 @@
       - homarr
       - influxdb
       - pihole
-      - pihole-iot
       - postgreshomarr
       - nginx
       - portainer
